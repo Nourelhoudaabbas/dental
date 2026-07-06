@@ -1,0 +1,8 @@
+body {
+  margin: 0;
+  background: #f8f9fa;
+}
+.bg-success {
+    --bs-bg-opacity: 1;
+    background-color: rgb(63 202 138) !important;
+}
